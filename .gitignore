@@ -1,0 +1,35 @@
+# Runtime artifacts created by the app
+Reports/
+UserSettings.json
+
+# Upgrade backups (created by SPFileManager.Upgrade.ps1 under the app root)
+backup/
+
+# Editor / IDE
+.vscode/
+.vs/
+.idea/
+*.swp
+*.swo
+*.suo
+*.user
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temporary / backup files
+*.bak
+*.tmp
+*.orig
+*~
+
+# Local AI-assistant state
+.claude/
+.codex
+CLAUDE.md
+AGENTS.md
+
+# Plan files
+*plan.md

@@ -1,0 +1,14 @@
+{
+  "appName": "SharePoint Cross-Tenant File Manager",
+  "version": "0.1.0",
+  "updateChannel": "stable",
+  "repoOwner": "ValyKay",
+  "repoName": "SharePoint-Cross-Tenant-File-Manager",
+  "branch": "main",
+  "files": [
+    "SPFileManager.ps1",
+    "SPFileManager.Upgrade.ps1",
+    "SPFileManager.Manifest.json",
+    "Launch.bat"
+  ]
+}
